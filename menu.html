@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Menu - Mellow Café</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <h2>Mellow Café ☕</h2>
+        <a href="index.html">Home</a>
+        <a href="order.html">My Order 🛒</a>
+    </header>
+
+    <main class="menu-page">
+        <h1>Our Menu</h1>
+        <p class="menu-intro">Choose your favorite treats!</p>
+
+        <h2 class="category-title">☕ Coffee</h2>
+        <div class="menu-grid">
+
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=400" alt="Turkish Coffee">
+                <h3>Turkish Coffee</h3>
+                <p>3 JD</p>
+                <button onclick="addItem('Turkish Coffee', 3)">Add to Order</button>
+            </div>
+
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1570968915860-54d5c301fa9f?w=400" alt="Mocha">
+                <h3>Mocha</h3>
+                <p>4 JD</p>
+                <button onclick="addItem('Mocha', 4)">Add to Order</button>
+            </div>
+
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1510707577719-ae7c14805e76?w=400" alt="Espresso">
+                <h3>Espresso</h3>
+                <p>2 JD</p>
+                <button onclick="addItem('Espresso', 2)">Add to Order</button>
+            </div>
+
+        </div>
+
+        <h2 class="category-title">🧊 Cold Drinks</h2>
+        <div class="menu-grid">
+
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=400" alt="Iced Coffee">
+                <h3>Iced Coffee</h3>
+                <p>4 JD</p>
+                <button onclick="addItem('Iced Coffee', 4)">Add to Order</button>
+            </div>
+
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?w=400" alt="Iced Latte">
+                <h3>Iced Latte</h3>
+                <p>4 JD</p>
+                <button onclick="addItem('Iced Latte', 4)">Add to Order</button>
+            </div>
+
+        </div>
+
+        <h2 class="category-title">🍹 Fresh Juices</h2>
+        <div class="menu-grid">
+
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1600271886742-f049cd451bba?w=400" alt="Orange Juice">
+                <h3>Orange Juice</h3>
+                <p>3 JD</p>
+                <button onclick="addItem('Orange Juice', 3)">Add to Order</button>
+            </div>
+
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1546173159-315724a31696?w=400" alt="Strawberry Juice">
+                <h3>Strawberry Juice</h3>
+                <p>3 JD</p>
+                <button onclick="addItem('Strawberry Juice', 3)">Add to Order</button>
+            </div>
+
+        </div>
+
+        <h2 class="category-title">🍰 Desserts</h2>
+        <div class="menu-grid">
+
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=400" alt="Chocolate Cake">
+                <h3>Chocolate Cake</h3>
+                <p>3 JD</p>
+                <button onclick="addItem('Chocolate Cake', 3)">Add to Order</button>
+            </div>
+
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=400" alt="Cheesecake">
+                <h3>Cheesecake</h3>
+                <p>4 JD</p>
+                <button onclick="addItem('Cheesecake', 4)">Add to Order</button>
+            </div>
+
+        </div>
+
+        <h2 class="category-title">🥪 Sandwiches & Light Meals</h2>
+        <div class="menu-grid">
+
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?w=400" alt="Club Sandwich">
+                <h3>Club Sandwich</h3>
+                <p>5 JD</p>
+                <button onclick="addItem('Club Sandwich', 5)">Add to Order</button>
+            </div>
+
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1525351484163-7529414344d8?w=400" alt="Avocado Toast">
+                <h3>Avocado Toast</h3>
+                <p>4 JD</p>
+                <button onclick="addItem('Avocado Toast', 4)">Add to Order</button>
+            </div>
+
+        </div>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

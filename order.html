@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Order - Mellow Café</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <h2>Mellow Café ☕</h2>
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+    </header>
+
+    <main class="order-page">
+        <h1>My Order 🛒</h1>
+        <p class="order-intro">Review your delicious choices!</p>
+
+        <div id="order-items"></div>
+
+        <div class="total-box">
+            <h2>Total: <span id="total-price">0 JD</span></h2>
+            <button onclick="confirmOrder()">Confirm Order</button>
+        </div>
+
+        <a href="menu.html" class="back-button">Back to Menu</a>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
